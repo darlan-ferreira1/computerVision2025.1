@@ -1,0 +1,1 @@
+Usando com obase o código fornecido, apique o processo de homografia uando 3 imagens para montar um panorama.
